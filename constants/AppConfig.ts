@@ -1,3 +1,3 @@
-export const APP_NAME = 'Excelsior';
-export const APP_SLUG = 'excelsior-app';
-export const APP_SCHEME = 'excelsior-app';
+export const APP_NAME = "Bledz";
+export const APP_SLUG = "bledz-67471852";
+export const APP_SCHEME = "excelsior-67471852";
